@@ -306,6 +306,7 @@ end
 
 function M.check()
   health.start("herdr.nvim")
+  health.info("Plugin version " .. require("herdr").version)
 
   if vim.fn.has("nvim-0.10") == 1 then
     health.ok("Neovim 0.10 or newer")

@@ -1,6 +1,10 @@
 local h = require("tests.harness")
 local health = require("herdr.health")
 
+h.test("the plugin reports its own version separately from Herdr", function()
+  h.eq("0.1.0", require("herdr").version)
+end)
+
 for _, endpoint in ipairs({ "yes", "no", "unknown" }) do
   h.test("health respects endpoint compatibility " .. endpoint .. " over private protocol compatibility", function()
     local original_system = vim.system

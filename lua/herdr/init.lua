@@ -1,4 +1,4 @@
-local M = {}
+local M = { version = "0.1.0" }
 
 local initialized = false
 local cleanup_group
